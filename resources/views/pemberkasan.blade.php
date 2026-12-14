@@ -33,7 +33,7 @@
                         <div style="padding: 35px;">
                             <div style="padding: 25px 30px; background: #fff8e1; border-left: 5px solid #f4b400; border-radius: 10px;">
                                 <p style="color: #1a3a6b; font-size: 16px; line-height: 1.9; margin: 0; font-weight: 600;">
-                                    Mahasiswa yang melakukan pemberkasan <strong style="color: #d32f2f;">wajib telah melakukan pembayaran registrasi</strong> dan <strong style="color: #d32f2f;"></strong> yang tertera pada kwitansi registrasi (dicetak melalui menu Pembayaran).
+                                    Mahasiswa yang melakukan pemberkasan <strong style="color: #d32f2f;">wajib telah melakukan pembayaran pendaftaran</strong>
                                 </p>
                             </div>
                         </div>
